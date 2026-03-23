@@ -1,0 +1,24 @@
+img{
+    width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  display: block;
+  margin: auto; 
+  }
+
+
+
+
+.titulo{
+    text-align: center;
+    text-decoration: solid;
+    background-color: rgb(64, 234, 163);
+    color: black;
+}
+.int{ 
+    border-color: black;
+    
+}
+body{ 
+    background-color: rgb(58, 178, 243);
+}
