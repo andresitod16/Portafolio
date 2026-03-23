@@ -1,24 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #0a192f, #020c1b);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+}
+
 img{
-    width: 250px;
-  height: 250px;
-  border-radius: 50%;
-  display: block;
-  margin: auto; 
-  }
-
-
-
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: 30px;
+    border: 4px solid orange;
+}
 
 .titulo{
-    text-align: center;
-    text-decoration: solid;
-    background-color: rgb(64, 234, 163);
+    margin-top: 15px;
+    background-color: orange;
     color: black;
+    padding: 10px;
+    font-size: 22px;
 }
-.int{ 
-    border-color: black;
-    
+
+.container{
+    width: 80%;
+    margin: 30px auto;
 }
-body{ 
-    background-color: rgb(58, 178, 243);
+
+.card{
+    background-color: #112240;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.proyecto{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.container_proyectos{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card__2{
+    background-color: #112240;
+    width: 260px;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card__2:hover{
+    transform: scale(1.05);
+}
+
+.card__2 img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card__2 a{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: orange;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.card__2 a:hover{
+    background-color: #ffb347;
 }
