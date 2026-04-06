@@ -1,4 +1,7 @@
-Listo 👌 aquí tienes el CSS completo con fondo de un solo color (sin degradado), limpio y bien combinado:
+.nav {
+    background-color: #0b1d36;
+    padding: 15px 30px;
+}
 
 * {
     margin: 0;
@@ -8,14 +11,12 @@ Listo 👌 aquí tienes el CSS completo con fondo de un solo color (sin degradad
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #0b1d36;
+
+    background: linear-gradient(135deg, #0a192f, #020c1b);
     text-align: center;
 }
 
-.nav {
-    background-color: #0b1d36;
-    padding: 15px 30px;
-}
+
 
 .nav__list {
     display: flex;
